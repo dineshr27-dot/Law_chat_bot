@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Legal AI Chat</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<div class="logo">
+<span class="logo-icon">⚖</span>
+<span class="logo-text">Legal AI</span>
+</div>
+
+<button class="new-chat" onclick="newChat()">+ New Chat</button>
+
+<div class="menu">
+
+<a href="/dashboard" class="menu-link">Dashboard</a>
+
+<a href="/history" class="menu-link">History</a>
+
+</div>
+
+</div>
+
+<!-- Chat Area -->
+
+<div class="chat-area">
+
+<!-- Chat messages -->
+
+<div id="chat" class="chat-container"></div>
+
+<!-- Chat Input -->
+
+<div class="chat-input">
+
+<input
+type="text"
+id="message"
+placeholder="Ask a legal question..."
+onkeypress="if(event.key === 'Enter'){sendMessage()}"
+
+>
+
+<button class="send-btn" onclick="sendMessage()">Send</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+
+</body>
+
+</html>
