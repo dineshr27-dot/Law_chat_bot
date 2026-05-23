@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="layout">
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<div class="logo">
+<span class="logo-icon">⚖</span>
+<span class="logo-text">Legal AI</span>
+</div>
+
+<a href="/chat">
+<button class="new-chat">+ New Chat</button>
+</a>
+
+<div class="menu">
+
+<a href="/dashboard" class="menu-link active">Dashboard</a>
+
+<a href="/history" class="menu-link">Chat History</a>
+
+</div>
+
+</div>
+
+<!-- Main -->
+
+<div class="main">
+
+<h1>Welcome back, Counselor</h1>
+<p>What would you like to do today?</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>Ask Legal Question</h3>
+<p>Get instant legal AI answers.</p>
+<a href="/chat">Start Research</a>
+</div>
+
+<div class="card">
+<h3>Upload Legal Document</h3>
+<p>Analyze contracts and evidence.</p>
+</div>
+
+<div class="card">
+<h3>View History</h3>
+<p>Access your previous chats.</p>
+<a href="/history">Go to History</a>
+</div>
+
+</div>
+
+</div>
+
+</div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
