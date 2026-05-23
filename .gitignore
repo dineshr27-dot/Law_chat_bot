@@ -49,10 +49,10 @@ npm-debug.log
 yarn-error.log
 package-lock.json
 
-# Large files and data (optional - uncomment if needed)
-# data/legal_dataset.csv
-# faiss_index/index.faiss
-# models/law_knowledge.csv
+# Large files and data
+data/legal_dataset.csv
+faiss_index/index.faiss
+models/law_knowledge.csv
 
 # Reports and generated files
 reports/*.html
