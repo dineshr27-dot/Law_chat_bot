@@ -70,4 +70,6 @@ htmlcov/
 # Temporary files
 *.tmp
 *.bak
-*.swp
+./data/*.tmp
+./models/*.tmp
+./venv/*.tmp
